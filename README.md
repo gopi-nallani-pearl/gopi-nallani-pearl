@@ -1,22 +1,10 @@
-[![MasterHead](https://as2.ftcdn.net/v2/jpg/05/19/92/91/1000_F_519929167_t4xSYAm3UnOB9xl64kNFqfjM2wGhoLVs.jpg)](https://github.com/gopichandnallani)
+![MasterHead](https://as2.ftcdn.net/v2/jpg/05/19/92/91/1000_F_519929167_t4xSYAm3UnOB9xl64kNFqfjM2wGhoLVs.jpg)
 
 <h1 align="center">Hi 👋, I'm Gopichand Nallani</h1>
 
 <h3 align="center">
   DevOps Engineer | Cloud Engineer | Kubernetes | Terraform | CI/CD | SRE
 </h3>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/gopichand-nallani/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Gopichand%20Nallani-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:nallanigopichand36@gmail.com">
-    <img src="https://img.shields.io/badge/Email-nallanigopichand36%40gmail.com-red?style=for-the-badge&logo=gmail" />
-  </a>
-  <a href="https://github.com/gopichandnallani">
-    <img src="https://img.shields.io/badge/GitHub-gopichandnallani-black?style=for-the-badge&logo=github" />
-  </a>
-</p>
 
 ---
 
@@ -126,20 +114,6 @@ My focus is on building cloud platforms that are:
 * Worked on cloud migration, platform modernization, infrastructure automation, and production support
 * Improved release reliability by standardizing CI/CD workflows, artifact management, and deployment automation
 * Automated repetitive operational tasks using **Python, Bash, PowerShell, and Groovy**
-
----
-
-## 📫 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/gopichand-nallani/" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Gopichand Nallani LinkedIn" height="30" width="40" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:nallanigopichand36@gmail.com">
-    <img align="center" src="https://img.icons8.com/color/48/gmail-new.png" alt="Gmail" height="35" width="35" />
-  </a>
-</p>
 
 ---
 
